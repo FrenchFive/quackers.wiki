@@ -1,3 +1,5 @@
+# WEBSITE DEPLOYED AS PRODUCTION 
+
 ## Quackers Website Deployment Guide
 
 This guide explains how to deploy the Quackers website on an Ubuntu server using Git, a Python virtual environment, Gunicorn, Nginx, and Supervisor. Follow these steps to replicate the deployment process.
@@ -46,7 +48,7 @@ sudo reboot
 
 After rebooting, reconnect via SSH.
 
-### 3. Clone the Repository
+#### 3. Clone the Repository
 
 Clone the Quackers repository from GitHub and navigate into the project directory:
 
